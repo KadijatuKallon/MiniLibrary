@@ -1,0 +1,26 @@
+Mini Library Management System - Submission Details
+---------------------------------------------------
+
+Repository URL:
+REPOSITORY_URL_HERE   # e.g., https://github.com/username/MiniLibrary
+
+Tagged Release:
+TAG_NAME_HERE         # e.g., week4-submission
+
+Submitted Files:
+1. operations.py       - Core CRUD and borrow/return functions
+2. demo.py             - Demonstration script showing system operations
+3. tests.py            - Unit tests for core functionality
+4. README.md           - Project overview, instructions, and notes
+5. UML.png             - Hand-drawn UML diagram (scanned)
+6. DesignRationale.pdf - Design rationale and explanations
+7. submission.txt      - This submission details file
+
+Notes:
+- All code is Python 3.12+ compatible.
+- Data is stored in memory (lists, dictionaries, tuples).
+- The demo script can be run sequentially to observe all features.
+- Unit tests cover CRUD operations, borrowing/returning, edge cases, and validation checks.
+
+Submission Prepared by:
+Mini Library Project Team
